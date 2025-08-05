@@ -5,7 +5,7 @@
     <p>Estos son los archivos: <%= archivos %></p>
   <p style="color: red;"><%= error %></p>
 <% } else { %>
-  <p>Archivos encontrados en: <code><%= ruta %></code></p>
+  <p>Se encontraron <%= archivos %> archivos con extensiones coincidentes en: <code><%= ruta %></code></p>
   <ul>
     <% encontrados.forEach(archivo => { %>
       <li><%= archivo %></li>
