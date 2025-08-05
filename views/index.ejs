@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <h1><%= title %></h1>
+   
+<form action="/search" method="GET">
+  <input type="text" name="unidad" placeholder="Unidad (ej: C: o /home)" required>
+  <input type="text" name="carpeta" placeholder="Carpeta (ej: Users o usuario)" required>
+  <input type="text" name="subcarpeta" placeholder="Subcarpeta (opcional)">
+  <input type="text" name="extension" placeholder="Extensión (ej: .pdf)" required>
+  <button type="submit">Buscar</button>
+</form>
+  </body>
+</html>

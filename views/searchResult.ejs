@@ -1,0 +1,14 @@
+<h2>Resultado de búsqueda</h2>
+
+<% if (error) { %>
+    <p><%= ruta %></p>
+    <p>Estos son los archivos: <%= archivos %></p>
+  <p style="color: red;"><%= error %></p>
+<% } else { %>
+  <p>Archivos encontrados en: <code><%= ruta %></code></p>
+  <ul>
+    <% encontrados.forEach(archivo => { %>
+      <li><%= archivo %></li>
+    <% }) %>
+  </ul>
+<% } %>
